@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Realistic twilight sky gradient (deep sapphire zenith to warm dusk plum/amber horizon) -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF12274A" />
+                <item android:offset="0.52" android:color="#FF293B6B" />
+                <item android:offset="0.82" android:color="#FF4A3F6E" />
+                <item android:offset="1" android:color="#FF6E4B5E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft horizon atmospheric glow -->
+    <path android:pathData="M54,96m-58,0a58,58 0 1,1 116,0a58,58 0 1,1 -116,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="96"
+                android:gradientRadius="58">
+                <item android:offset="0" android:color="#66E89974" />
+                <item android:offset="0.6" android:color="#228B6B8E" />
+                <item android:offset="1" android:color="#008B6B8E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp star points in upper twilight sky -->
+    <path android:fillColor="#E6FFFFFF" android:pathData="M79,22 C79.4,24.2 80.0,24.8 82.2,25.2 C80.0,25.6 79.4,26.2 79,28.4 C78.6,26.2 78.0,25.6 75.8,25.2 C78.0,24.8 78.6,24.2 79,22 Z" />
+    <path android:fillColor="#B3FFFFFF" android:pathData="M88,31m-1.0,0a1.0,1.0 0 1,1 2.0,0a1.0,1.0 0 1,1 -2.0,0" />
+    <path android:fillColor="#99BAE6FD" android:pathData="M24,28m-1.1,0a1.1,1.1 0 1,1 2.2,0a1.1,1.1 0 1,1 -2.2,0" />
+</vector>
